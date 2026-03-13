@@ -1,0 +1,5 @@
+month=input("Enter month=").lower()
+if month=="march" or month=="april" or month=="may" or month=="june":
+    print("season is summer")
+else:
+    print("season is not  summer")
